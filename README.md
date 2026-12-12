@@ -5,30 +5,7 @@ Bu proje, **ArduCopter SITL** ve **Gazebo Harmonic** ortamında `iris_with_gimba
 
 ---
 
-## Teslim Klasörü Yapısı
 
-```text
-renk-avcisi-gazebo/
-├── renk_avcisi.py                           # Ana görev yazılımı (PID + MAV_FRAME_BODY_NED + Bağımsız RTL)
-├── pid_ayar_testi.py                        # Bölüm 3: 5m mesafe / 5m irtifa 6 setlik deneysel PID ölçüm & grafik aracı
-├── PID_ANALIZ_RAPORU.md                     # Bölüm 3 & 4: PID kazanç tablosu, grafikler, P vs PID karşılaştırması
-├── CANLI_SINAV_REHBERI.md                   # Metod sözlüğü, zihin haritası ve canlı sınav tek-satır değişim rehberi
-├── zihin_haritasi.html                      # Tarayıcıda açılabilen renkli zihin haritası & canlı PID simülatörü
-├── RTL_DOGRULAMA_NOTU.md                    # RTL 30m hatası analizi ve 15m ölçüm doğrulaması
-├── pid_analiz/
-│   ├── csv/                                 # 6 PID kazanç setinin (zaman, hata_x, hata_y, P, I, D, çıkış) CSV'leri
-│   └── grafikler/                           # Her setin hata-zaman grafiği + ortak karşılaştırma + P vs PID grafiği
-├── test_senaryolari/
-│   ├── pid_senaryo_A/                       # Bölüm 4: PID ile Senaryo A (ucus_kayitlari.csv + konsol_logu.txt)
-│   ├── pid_senaryo_C/                       # Bölüm 4: PID ile Senaryo C (ucus_kayitlari.csv + konsol_logu.txt)
-│   ├── pid_sure_dolma_40sn/                 # 40 sn süre dolma -> bağımsız RTL eve dönüş testi
-│   └── senaryo_{A,B,C,D}/                   # Önceki P kontrolcü referans uçuş kayıtları
-└── videolar/
-    ├── ham_kamera.mp4
-    └── isaretli_kamera.mp4
-```
-
----
 
 ## 1. Bölüm 2 & 3 Özeti — PID Kazanç Ayarlama Tablosu (`5 m` Mesafe, `5 m` İrtifa)
 
